@@ -1,0 +1,1 @@
+//A login is performed validating that the user is registered, if not, they must go to register with name, email and create a password. When you complete this step, you can log in with the data entered later.

@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin",
+      "email": "admin@crudtask.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "name": "Juan",
+      "email": "juan@crudtask.com",
+      "password": "juan123",
+      "role": "user"
+    }
+  ],
+  }
